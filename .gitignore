@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+ENV/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Pytest caché
+.pytest_cache/
+
+# Playwright caché de navegadores
+playwright/.cache/
+
+# Logs y capturas temporales
+*.log
+*.tmp
+
+# Carpetas de sistema
+.DS_Store
+Thumbs.db
