@@ -39,30 +39,6 @@ Se aplicaron las siguientes técnicas de diseño de pruebas:
 
 ---
 
-## 📂 Estructura del Proyecto
-Autom_SBolivar/
-│
-├── .github/
-│   └── workflows/
-│       └── playwright.yml         
-│
-├── pages/
-│   └── practice_form_page.py      
-│
-├── tests/
-│   ├── test_happy_path.py         
-│   ├── test_negative_cases.py     
-│   ├── test_combinations.py       
-│   └── test_dynamic_elements.py   
-│
-├── screenshots/                   
-│
-├── requirements.txt               
-├── conftest.py                    
-├── pytest.ini                     
-└── README.md                      
----
-
 ## 🚀 Tecnologías Utilizadas
 - Python 3.10
 - Playwright
